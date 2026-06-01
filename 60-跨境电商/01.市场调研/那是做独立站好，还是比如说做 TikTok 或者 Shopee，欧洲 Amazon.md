@@ -1,0 +1,1 @@
+那是做独立站好，还是比如说做 TikTok 或者 Shopee，欧洲 Amazon

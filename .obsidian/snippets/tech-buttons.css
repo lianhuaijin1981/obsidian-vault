@@ -1,0 +1,5 @@
+div.tech-btn-group > a:hover {
+  box-shadow: 0 0 15px currentColor, 0 0 5px currentColor inset !important; /* 内外双发光，效果更强 */
+  background: #2a2a3e !important;
+  transform: translateY(-1px) !important;
+}

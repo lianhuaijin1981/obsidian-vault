@@ -1,0 +1,11 @@
+# 忽略所有包含token/密钥的文件
+*token*.md
+*.token.md
+token*.md
+*secret*.md
+*key*.md
+*.key
+*.pem
+*.crt
+.obsidian/workspace.json
+.obsidian/workspace.json.bak

@@ -1,0 +1,8 @@
+{
+  "cssTheme": "Minimal",
+  "enabledCssSnippets": [
+    "status-badges",
+    "tech-buttons"
+  ],
+  "theme": "obsidian"
+}

@@ -1,0 +1,16 @@
+/* 状态标签胶囊按钮（优化呼吸感版） */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 20px; /* 加大内边距，胶囊更饱满 */
+  border-radius: 24px; /* 加大圆角，更圆润 */
+  margin: 0 4px;
+  font-weight: bold;
+  color: #fff;
+  font-size: 14px;
+}
+.status-badge.completed { background: #00FF00; color: #000; }
+.status-badge.todo { background: #4CAF50; }
+.status-badge.weekly { background: #9C27B0; }
+.status-badge.overdue { background: #607D8B; }
+.status-badge.in-progress { background: #212121; border: 1px solid #fff; }
